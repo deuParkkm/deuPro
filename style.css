@@ -1,0 +1,243 @@
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-ExtraLight.woff2);
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2);
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2);
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2);
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2);
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2);
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-ExtraLight.woff2);
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2);
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2);
+    font-weight: 700;
+    font-display: swap;
+}
+
+#container01 {
+    width: 600px;
+    height: 430px;
+    padding: 10px;
+    text-align: center;
+    margin: auto;
+}
+
+#container02 {
+    width: 600px;
+    height: 300px;
+    padding: 10px;
+    text-align: center;
+    margin: auto;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    margin: 20px auto;
+    background-color: orange;
+    background: linear-gradient(to right, transparent, rgba(224, 142, 69, 0.45), transparent);
+}
+
+header {
+    display: inline-block;
+    width: 300px;
+    height: 130px;
+    background-color: orange;
+    border-radius: 20px;
+    border: 3px solid white;
+    box-shadow: 0px 0px 5px white;
+}
+
+.card {
+    width: 200px;
+    height: 150px;
+    margin: 15px;
+    padding: 10px;
+    display: inline-block;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    border: 3px solid white;
+    box-shadow: 0px 0px 5px white;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.nav_card {
+    width: 70px;
+    height: 30px;
+    padding: 10px;
+    margin: 15px;
+    display: inline-block;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    border: 3px solid white;
+    box-shadow: 0px 0px 5px white;
+}
+
+.nav_card:hover {
+    transform: translateY(-3px);
+}
+
+a {
+    text-decoration: none;
+}
+
+ul li {
+    font-size: 20px;
+    line-height: 55px;
+    text-align: left;
+    list-style: none;
+    text-decoration: underline;
+}
+
+body {
+    text-align: center;
+    font-family: 'MaruBuri';
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url('image/Night.jpeg');
+    background-size: cover;
+}
+
+.popup-toggle {
+    display: none;
+}
+
+.click-area {
+    width: 250px;
+    height: 150px;
+    margin: 20px;
+    padding: 5px;
+    color: white;
+    display: inline-block;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    border: 3px solid white;
+    box-shadow: 0px 0px 5px white;
+    line-height: 30px;
+}
+
+.click-area:hover {
+    transform: translateY(-3px);
+}
+
+.area-1 {
+    background-color: orange;
+}
+
+.area-2 {
+    background-color: yellowgreen;
+}
+
+.modals-container {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-backdrop {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.modal-content-group {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 20px;
+    pointer-events: none;
+}
+
+.modal-box {
+    pointer-events: auto;
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    width: 400px;
+    height: 400px;   
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.modal-box h3 {
+    margin-top: 0;
+    color: #1f2937;
+}
+
+.modal-box p {
+    color: #4b5563;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+#popup-toggle-1:checked ~ .container-1,
+#popup-toggle-2:checked ~ .container-2 {
+    display: flex;
+}
+
+img {
+    width: 380px;
+    height: 280px;
+}

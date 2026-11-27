@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>일일 숏컷-야키니쿠</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>일일 숏컷</h1>
+        <p>일본어 한단어로 짧게 끝내기</p>
+    </header>
+    <hr>
+
+    <nav>
+        <a href="index.html">
+            <div class="nav_card">
+                메인
+            </div>
+        </a>
+        <a href="my.html">
+            <div class="nav_card">
+                소개
+            </div>
+        </a>
+        <a href="ramen.html">
+            <div class="nav_card">
+                라멘
+            </div>
+        </a>
+        <a href="drink.html">
+            <div class="nav_card">
+                음료·술
+            </div>
+        </a>
+    </nav>
+    <hr>
+
+    <main>
+        <input type="checkbox" id="popup-toggle-1" class="popup-toggle">
+        <label for="popup-toggle-1" class="click-area area-1">
+            <div>
+                주요 소고기 부위
+            </div>
+            <div>
+                タン<br>
+                カルビ<br>
+                ハラミ
+            </div>
+            <div>
+                (클릭하여 열기)
+            </div>
+        </label>    
+        <div class="modals-container container-1">
+            <label for="popup-toggle-1" class="modal-backdrop"></label>
+            <div class="modal-content-group">
+                <div class="modal-box">
+                    <h3>タン 탄</h3>
+                    <p>우설</p>
+                    <p>아삭하면서 쫄깃한 식감이 특징</p>
+                    <img src="image/tan.png" alt="탄">
+                </div>
+                <div class="modal-box">
+                    <h3>カルビ 가루비</h3>
+                    <p>갈비</p>
+                    <p>기름기가 많고 씹는 맛이 풍부한 것이 특징</p>
+                    <img src="image/garubi.png" alt="가루비">
+                </div>
+                <div class="modal-box">
+                    <h3>ハラミ 하라미</h3>
+                    <p>안창살</p>
+                    <p>지방과 육즙이 풍부한 것이 특징</p>
+                    <img src="image/harami.png" alt="하라미">
+                </div>
+            </div>
+        </div>
+
+        <input type="checkbox" id="popup-toggle-2" class="popup-toggle">
+        <label for="popup-toggle-2" class="click-area area-2">
+            <div>
+                주문 용어
+            </div>
+            <div>
+                盛り合わせ<br>
+                おすすめ<br>
+                飲み放題
+            </div>
+            <div>
+                (클릭하여 열기)
+            </div>
+        </label>
+        <div class="modals-container container-2">
+            <label for="popup-toggle-2" class="modal-backdrop"></label>
+            <div class="modal-content-group">
+                <div class="modal-box">
+                    <h3>盛り合わせ 모리아와세</h3>
+                    <p>모듬 메뉴</p>
+                    <p>여러 부위를 한 접시에 담아 제공하는 모듬 메뉴</p>
+                    <img src="image/moriawase.png" alt="모리아와세">
+                </div>
+                <div class="modal-box">
+                    <h3>おすすめ 오스스메</h3>
+                    <p>가게 추천 메뉴</p>
+                    <p>가장 신선하고 자신있게 내놓는 추천 부위</p>
+                    <img src="image/osusume.png" alt="오스스메">
+                </div>
+                <div class="modal-box">
+                    <h3>飲み放題 노미호다이</h3>
+                    <p>음료 무한 리필</p>
+                    <p>정해진 시간 동안 주류와 음료를 무제한으로 마시는 시스템</p>
+                    <img src="image/nomihodai.png" alt="노미호다이">
+                </div>
+            </div>
+        </div>
+    </main>
+    <hr>
+</body>
+</html>
