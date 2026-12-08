@@ -202,7 +202,7 @@ body {
 
 .click-area {
     width: 250px;
-    height: 150px;
+    height: 200px;
     margin: 20px;
     padding: 5px;
     display: inline-block;
@@ -213,7 +213,7 @@ body {
     transition: transform 0.2s;
     border: 3px solid white;
     box-shadow: 0px 0px 5px white;
-    line-height: 30px;
+    line-height: 40px;
 }
 
 .click-area:hover {
